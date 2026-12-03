@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Prijszuil Ype Kramer",
+    "slug": "prijszuil",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "./assets/images/icon.png",
+    "scheme": "prijszuil",
+    "assetBundlePatterns": [
+      "assets/**"
+    ],
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A3A6B"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "nl.ypekramer.prijszuil"
+    },
+    "android": {
+      "package": "nl.ypekramer.prijszuil",
+      "versionCode": 4,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#1A3A6B"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "dfc1b4eb-e2b8-40f6-abde-e357901fc671"
+      }
+    },
+    "owner": "ddvyks-team"
+  }
+}

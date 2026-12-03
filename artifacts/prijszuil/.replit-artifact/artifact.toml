@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "Prijszuil Ype Kramer"
+version = "1.0.0"
+id = "artifacts/prijszuil"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 22828
+
+[services.development]
+run = "pnpm --filter @workspace/prijszuil run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/prijszuil", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/prijszuil", "run", "serve" ]
+
+[services.env]
+PORT = "22828"
+BASE_PATH = "/"
