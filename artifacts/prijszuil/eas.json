@@ -5,7 +5,11 @@
   },
   "build": {
     "base": {
-      "node": "22.0.0",
+      "node": "20.19.4",
+      "pnpm": "10.26.1",
+      "android": {
+        "image": "ubuntu-24.04-jdk-17-ndk-r27b"
+      },
       "environment": "production",
       "env": {
         "NPM_CONFIG_LEGACY_PEER_DEPS": "true"
